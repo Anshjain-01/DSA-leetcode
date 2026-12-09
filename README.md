@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0056-merge-intervals) |
 | [0079-word-search](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0079-word-search) |
 | [0118-pascals-triangle](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0189-rotate-array](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0200-number-of-islands) |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0907-sum-of-subarray-minimums) |
