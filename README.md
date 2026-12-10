@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2256-minimum-average-difference](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2270-number-of-ways-to-split-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/Anshjain-01/DSA-leetcode/tree/master/0735-asteroid-collision) |
+| [2295-replace-elements-in-an-array](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/Anshjain-01/DSA-leetcode/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3498-reverse-degree-of-a-string](https://github.com/Anshjain-01/DSA-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Hash Table
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Anshjain-01/DSA-leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Anshjain-01/DSA-leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Anshjain-01/DSA-leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/Anshjain-01/DSA-leetcode/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
