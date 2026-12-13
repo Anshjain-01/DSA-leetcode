@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2270-number-of-ways-to-split-array](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2270-number-of-ways-to-split-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
+| [2381-shifting-letters-ii](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2381-shifting-letters-ii) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Anshjain-01/DSA-leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Anshjain-01/DSA-leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Anshjain-01/DSA-leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [2381-shifting-letters-ii](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2381-shifting-letters-ii) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/Anshjain-01/DSA-leetcode/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Anshjain-01/DSA-leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2270-number-of-ways-to-split-array) |
+| [2381-shifting-letters-ii](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2381-shifting-letters-ii) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Anshjain-01/DSA-leetcode/tree/master/2483-minimum-penalty-for-a-shop) |
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/Anshjain-01/DSA-leetcode/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Anshjain-01/DSA-leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
